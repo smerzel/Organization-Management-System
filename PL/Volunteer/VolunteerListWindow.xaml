@@ -1,0 +1,206 @@
+﻿
+
+<!--<Window x:Class="PL.Volunteer.VolunteerListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.Volunteer"
+        mc:Ignorable="d"
+        Loaded="VolunteerListWindow_Loaded"
+        Closed="VolunteerListWindow_Closed"
+        Title="VolunteerListWindow" Height="450" Width="800"
+        DataContext="{Binding RelativeSource={RelativeSource Self}}">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40*"/>
+            <RowDefinition Height="500*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        --><!-- Top filter row --><!--
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Label Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Content="Select Category:" Margin="10"/>
+            <ComboBox Grid.Column="0" Margin="10"
+                      SelectedValue="{Binding Path=callType, Mode=TwoWay}"
+                      ItemsSource="{Binding Source={StaticResource CallTypeCollection}}"
+                      SelectionChanged="ComboBoxCallType_SelectionChanged"/>
+            <ComboBox Grid.Column="1" Margin="10"
+          SelectedValue="{Binding Path=selectedSort, Mode=TwoWay}"
+          ItemsSource="{Binding Source={StaticResource SortVolunteerCollection}}" SelectionChanged="ComboBox_SortVolunteer_SelectionChanged"
+         />
+        </Grid>
+
+        --><!-- DataGrid for display --><!--
+        <DataGrid Grid.Row="1" Margin="10"
+                  AutoGenerateColumns="False"
+                  HeadersVisibility="Column"
+                  CanUserAddRows="False"
+                  CanUserDeleteRows="False"
+                  IsReadOnly="True"
+                  SelectionMode="Single"
+                  SelectionUnit="FullRow"
+                  GridLinesVisibility="All"
+                  BorderThickness="1"
+                  ItemsSource="{Binding Path=VolunteerList}"
+                  SelectedItem="{Binding SelectedVolunteer}"
+                  MouseDoubleClick="updateVolunteer_MouseDoubleClick">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="תעודת זהות" Binding="{Binding Id}" Width="*" />
+                <DataGridTextColumn Header="שם מתנדב" Binding="{Binding FullName}" Width="*" />
+                <DataGridTemplateColumn Header="פעיל" Width="Auto">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <CheckBox IsEnabled="False" IsChecked="{Binding Active}" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn Header="שיחות שבוצעו" Binding="{Binding TotalCallsHandledByTheVolunteer}" Width="*" />
+                <DataGridTextColumn Header="שיחות שבוטלו" Binding="{Binding TotalCallsCanceledByTheVolunteer}" Width="*" />
+                <DataGridTextColumn Header="שיחות שפג תוקפן" Binding="{Binding TotalNumberOfExpiredCallsByTheVolunteer}" Width="*" />
+                <DataGridTextColumn Header="מספר קריאה בתהליך" Binding="{Binding IdNumberOfTheCallBeingProcessed}" Width="*" />
+                <DataGridTextColumn Header="סוג קריאה נוכחי" Binding="{Binding CallType}" Width="*" />
+                <DataGridTemplateColumn Header="עדכון מתנדב" Width="Auto">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="עדכון" Click="btnUpdateVolunteer_Click"  />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                --><!-- עמודת מחיקה עם כפתור --><!--
+                <DataGridTemplateColumn Header="מחיקת מתנדב" Width="Auto">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="מחק" Click="btnDeleteVolunteer_Click"   Visibility="{Binding DataContext.IsManager, 
+                             RelativeSource={RelativeSource AncestorType=Window}, 
+                             Converter={StaticResource BoolToVisibilityConverter}}" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        --><!-- Add Button --><!--
+        <Button Content="Add" Grid.Row="2" HorizontalAlignment="Center" Height="50" Width="100" Margin="10" Click="btnAdd_Click"/>
+    </Grid>
+</Window>-->
+<Window x:Class="PL.Volunteer.VolunteerListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.Volunteer"
+        mc:Ignorable="d"
+        Loaded="VolunteerListWindow_Loaded"
+        Closed="VolunteerListWindow_Closed"
+        Title="VolunteerListWindow"
+        Height="450"
+        Width="800"
+        DataContext="{Binding RelativeSource={RelativeSource Self}}" Background="#012A4A">
+
+    <Grid >
+        <!--<Grid Background="Transparent">-->
+            <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Top filter row -->
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Label Grid.Column="0"
+                   VerticalAlignment="Center"
+                   HorizontalAlignment="Right"
+                   Content="Select Category:"
+                   Margin="10"/>
+            <ComboBox Grid.Column="0"
+                      Margin="10"
+                      SelectedValue="{Binding Path=callType, Mode=TwoWay}"
+                      ItemsSource="{Binding Source={StaticResource CallTypeCollection}}"
+                      SelectionChanged="ComboBoxCallType_SelectionChanged"/>
+            <ComboBox Grid.Column="1"
+                      Margin="10"
+                      SelectedValue="{Binding Path=selectedSort, Mode=TwoWay}"
+                      ItemsSource="{Binding Source={StaticResource SortVolunteerCollection}}"
+                      SelectionChanged="ComboBox_SortVolunteer_SelectionChanged"/>
+        </Grid>
+
+        <!-- DataGrid for display -->
+        <DataGrid Grid.Row="1"
+                  Margin="10"
+                  AutoGenerateColumns="False"
+                  HeadersVisibility="Column"
+                  CanUserAddRows="False"
+                  CanUserDeleteRows="False"
+                  IsReadOnly="True"
+                  SelectionMode="Single"
+                  SelectionUnit="FullRow"
+                  GridLinesVisibility="All"
+                  BorderThickness="1"
+                  ItemsSource="{Binding Path=VolunteerList}"
+                  SelectedItem="{Binding SelectedVolunteer}"
+                  MouseDoubleClick="updateVolunteer_MouseDoubleClick">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="תעודת זהות" Binding="{Binding Id}" Width="*" />
+                <DataGridTextColumn Header="שם מתנדב" Binding="{Binding FullName}" Width="*" />
+                <DataGridTemplateColumn Header="פעיל" Width="Auto">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <CheckBox IsEnabled="False" IsChecked="{Binding Active}" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn Header="שיחות שבוצעו" Binding="{Binding TotalCallsHandledByTheVolunteer}" Width="*" />
+                <DataGridTextColumn Header="שיחות שבוטלו" Binding="{Binding TotalCallsCanceledByTheVolunteer}" Width="*" />
+                <DataGridTextColumn Header="שיחות שפג תוקפן" Binding="{Binding TotalNumberOfExpiredCallsByTheVolunteer}" Width="*" />
+                <DataGridTextColumn Header="מספר קריאה בתהליך" Binding="{Binding IdNumberOfTheCallBeingProcessed}" Width="*" />
+                <DataGridTextColumn Header="סוג קריאה נוכחי" Binding="{Binding CallType}" Width="*" />
+                <DataGridTemplateColumn Header="עדכון מתנדב" Width="Auto">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="עדכון" Click="btnUpdateVolunteer_Click" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="מחיקת מתנדב" Width="Auto">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="מחק"
+                                    Click="btnDeleteVolunteer_Click"
+                                    Visibility="{Binding DataContext.IsManager,
+                                        RelativeSource={RelativeSource AncestorType=Window},
+                                        Converter={StaticResource BoolToVisibilityConverter}}" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Add Button -->
+        <Button Content="Add"
+                Grid.Row="2"
+                HorizontalAlignment="Center"
+                Height="50"
+                Width="100"
+                Margin="10"
+                Click="btnAdd_Click"/>
+    </Grid>
+</Window>
+
+   
+
+
+

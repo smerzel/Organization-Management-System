@@ -1,0 +1,503 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCall>
+  <Call>
+    <Id>1024</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>30 JABOTINSKY ST, PETAH TIKVA, ISRAEL</CallFullAddress>
+    <Latitude>32.0907291</Latitude>
+    <Longitude>34.8782047</Longitude>
+    <OpeningTime>2025-06-14T20:17:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-15T01:08:44</CallFinishMaximumTime>
+    <VerbalDescription>FIRE IN RESIDENTIAL BUILDING</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1025</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>17 ROTHSCHILD BLVD, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0659196</Latitude>
+    <Longitude>34.7751233</Longitude>
+    <OpeningTime>2025-07-07T15:22:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-08T01:14:44</CallFinishMaximumTime>
+    <VerbalDescription>FIRE IN RESIDENTIAL BUILDING</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1026</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>21 HERZL ST, HAIFA, ISRAEL</CallFullAddress>
+    <Latitude>32.8166653</Latitude>
+    <Longitude>34.9969731</Longitude>
+    <OpeningTime>2025-06-29T16:40:44</OpeningTime>
+    <CallFinishMaximumTime />
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1027</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>5 HANEVIIM ST, BEERSHEBA, ISRAEL</CallFullAddress>
+    <Latitude>31.2502</Latitude>
+    <Longitude>34.79261</Longitude>
+    <OpeningTime>2025-06-23T01:32:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-23T10:37:44</CallFinishMaximumTime>
+    <VerbalDescription>PERSON TRAPPED IN ELEVATOR</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1028</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>25 YEHUDA HALEVI ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0638923</Latitude>
+    <Longitude>34.7723123</Longitude>
+    <OpeningTime>2025-06-10T09:50:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-10T16:38:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1029</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>50 ARLOZOROV ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0867933</Latitude>
+    <Longitude>34.7895122</Longitude>
+    <OpeningTime>2025-06-21T02:51:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-21T08:24:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1030</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>13 SDEROT BEN GURION, TEL AVIV-YAFO, ISRAEL</CallFullAddress>
+    <Latitude>32.0809022</Latitude>
+    <Longitude>34.7742549</Longitude>
+    <OpeningTime>2025-06-19T10:31:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-19T15:08:44</CallFinishMaximumTime>
+    <VerbalDescription>PERSON TRAPPED IN ELEVATOR</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1031</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>30 JABOTINSKY ST, PETAH TIKVA, ISRAEL</CallFullAddress>
+    <Latitude>32.0907291</Latitude>
+    <Longitude>34.8782047</Longitude>
+    <OpeningTime>2025-06-27T13:46:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-27T16:28:44</CallFinishMaximumTime>
+    <VerbalDescription>COLLAPSED WALL</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1032</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>17 ROTHSCHILD BLVD, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0659196</Latitude>
+    <Longitude>34.7751233</Longitude>
+    <OpeningTime>2025-06-11T21:46:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-12T03:01:44</CallFinishMaximumTime>
+    <VerbalDescription>MEDICAL EMERGENCY</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1033</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>21 HERZL ST, HAIFA, ISRAEL</CallFullAddress>
+    <Latitude>32.8166653</Latitude>
+    <Longitude>34.9969731</Longitude>
+    <OpeningTime>2025-06-18T22:43:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-19T06:49:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1034</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>5 HANEVIIM ST, BEERSHEBA, ISRAEL</CallFullAddress>
+    <Latitude>31.2502</Latitude>
+    <Longitude>34.79261</Longitude>
+    <OpeningTime>2025-06-16T02:22:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-16T08:20:44</CallFinishMaximumTime>
+    <VerbalDescription>FIRE IN RESIDENTIAL BUILDING</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1035</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>25 YEHUDA HALEVI ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0638923</Latitude>
+    <Longitude>34.7723123</Longitude>
+    <OpeningTime>2025-06-15T23:37:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-16T07:04:44</CallFinishMaximumTime>
+    <VerbalDescription>MEDICAL EMERGENCY</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1036</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>50 ARLOZOROV ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0867933</Latitude>
+    <Longitude>34.7895122</Longitude>
+    <OpeningTime>2025-06-17T11:53:44</OpeningTime>
+    <CallFinishMaximumTime />
+    <VerbalDescription>COLLAPSED WALL</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1037</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>13 SDEROT BEN GURION, TEL AVIV-YAFO, ISRAEL</CallFullAddress>
+    <Latitude>32.0809022</Latitude>
+    <Longitude>34.7742549</Longitude>
+    <OpeningTime>2025-06-28T03:39:44</OpeningTime>
+    <CallFinishMaximumTime />
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1038</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>30 JABOTINSKY ST, PETAH TIKVA, ISRAEL</CallFullAddress>
+    <Latitude>32.0907291</Latitude>
+    <Longitude>34.8782047</Longitude>
+    <OpeningTime>2025-06-09T06:17:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-09T15:50:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1039</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>17 ROTHSCHILD BLVD, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0659196</Latitude>
+    <Longitude>34.7751233</Longitude>
+    <OpeningTime>2025-06-23T18:30:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-24T03:21:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1040</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>21 HERZL ST, HAIFA, ISRAEL</CallFullAddress>
+    <Latitude>32.8166653</Latitude>
+    <Longitude>34.9969731</Longitude>
+    <OpeningTime>2025-07-05T18:06:44</OpeningTime>
+    <CallFinishMaximumTime />
+    <VerbalDescription>MEDICAL EMERGENCY</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1041</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>5 HANEVIIM ST, BEERSHEBA, ISRAEL</CallFullAddress>
+    <Latitude>31.2502</Latitude>
+    <Longitude>34.79261</Longitude>
+    <OpeningTime>2025-06-16T13:53:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-16T23:13:44</CallFinishMaximumTime>
+    <VerbalDescription>FIRE IN RESIDENTIAL BUILDING</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1043</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>50 ARLOZOROV ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0867933</Latitude>
+    <Longitude>34.7895122</Longitude>
+    <OpeningTime>2025-06-17T06:24:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-17T11:54:44</CallFinishMaximumTime>
+    <VerbalDescription>PERSON TRAPPED IN ELEVATOR</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1045</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>30 JABOTINSKY ST, PETAH TIKVA, ISRAEL</CallFullAddress>
+    <Latitude>32.0907291</Latitude>
+    <Longitude>34.8782047</Longitude>
+    <OpeningTime>2025-06-24T23:54:44</OpeningTime>
+    <CallFinishMaximumTime />
+    <VerbalDescription>COLLAPSED WALL</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1046</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>17 ROTHSCHILD BLVD, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0659196</Latitude>
+    <Longitude>34.7751233</Longitude>
+    <OpeningTime>2025-06-24T20:28:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-24T21:03:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1047</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>21 HERZL ST, HAIFA, ISRAEL</CallFullAddress>
+    <Latitude>32.8166653</Latitude>
+    <Longitude>34.9969731</Longitude>
+    <OpeningTime>2025-06-13T11:23:44</OpeningTime>
+    <CallFinishMaximumTime />
+    <VerbalDescription>MEDICAL EMERGENCY</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1048</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>5 HANEVIIM ST, BEERSHEBA, ISRAEL</CallFullAddress>
+    <Latitude>31.2502</Latitude>
+    <Longitude>34.79261</Longitude>
+    <OpeningTime>2025-06-13T15:39:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-13T17:34:44</CallFinishMaximumTime>
+    <VerbalDescription>MEDICAL EMERGENCY</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1049</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>25 YEHUDA HALEVI ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0638923</Latitude>
+    <Longitude>34.7723123</Longitude>
+    <OpeningTime>2025-06-18T23:54:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-19T07:16:44</CallFinishMaximumTime>
+    <VerbalDescription>PERSON TRAPPED IN ELEVATOR</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1016</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>13 SDEROT BEN GURION, TEL AVIV-YAFO, ISRAEL</CallFullAddress>
+    <Latitude>32.085383</Latitude>
+    <Longitude>34.771345</Longitude>
+    <OpeningTime>2025-06-18T07:01:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-11T00:00:00</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1008</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>50 ARLOZOROV ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>-1</Latitude>
+    <Longitude>-1</Longitude>
+    <OpeningTime>2025-06-19T03:11:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-09T00:00:00</CallFinishMaximumTime>
+    <VerbalDescription>COLLAPSED WALL</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1042</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>25 YEHUDA HALEVI ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>-1</Latitude>
+    <Longitude>-1</Longitude>
+    <OpeningTime>2025-06-17T05:33:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-11T00:00:00</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1044</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>13 SDEROT BEN GURION, TEL AVIV-YAFO, ISRAEL</CallFullAddress>
+    <Latitude>32.085383</Latitude>
+    <Longitude>34.771345</Longitude>
+    <OpeningTime>2025-06-11T16:31:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-09T00:00:00</CallFinishMaximumTime>
+    <VerbalDescription>MEDICAL EMERGENCY</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1000</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>25 YEHUDA HALEVI ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0638923</Latitude>
+    <Longitude>34.7723123</Longitude>
+    <OpeningTime>2025-07-01T13:51:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-01T17:43:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1001</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>50 ARLOZOROV ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0867933</Latitude>
+    <Longitude>34.7895122</Longitude>
+    <OpeningTime>2025-06-13T03:54:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-13T06:21:44</CallFinishMaximumTime>
+    <VerbalDescription>FIRE IN RESIDENTIAL BUILDING</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1002</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>13 SDEROT BEN GURION, TEL AVIV-YAFO, ISRAEL</CallFullAddress>
+    <Latitude>32.0809022</Latitude>
+    <Longitude>34.7742549</Longitude>
+    <OpeningTime>2025-06-24T19:12:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-24T22:36:44</CallFinishMaximumTime>
+    <VerbalDescription>PERSON TRAPPED IN ELEVATOR</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1003</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>30 JABOTINSKY ST, PETAH TIKVA, ISRAEL</CallFullAddress>
+    <Latitude>32.0907291</Latitude>
+    <Longitude>34.8782047</Longitude>
+    <OpeningTime>2025-06-30T22:45:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-01T08:37:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1004</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>17 ROTHSCHILD BLVD, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0659196</Latitude>
+    <Longitude>34.7751233</Longitude>
+    <OpeningTime>2025-06-25T22:21:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-26T02:25:44</CallFinishMaximumTime>
+    <VerbalDescription>PERSON TRAPPED IN ELEVATOR</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1005</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>21 HERZL ST, HAIFA, ISRAEL</CallFullAddress>
+    <Latitude>32.8166653</Latitude>
+    <Longitude>34.9969731</Longitude>
+    <OpeningTime>2025-06-29T06:35:44</OpeningTime>
+    <CallFinishMaximumTime />
+    <VerbalDescription>COLLAPSED WALL</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1006</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>5 HANEVIIM ST, BEERSHEBA, ISRAEL</CallFullAddress>
+    <Latitude>31.2502</Latitude>
+    <Longitude>34.79261</Longitude>
+    <OpeningTime>2025-07-06T11:42:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-06T14:25:44</CallFinishMaximumTime>
+    <VerbalDescription>FIRE IN RESIDENTIAL BUILDING</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1007</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>25 YEHUDA HALEVI ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0638923</Latitude>
+    <Longitude>34.7723123</Longitude>
+    <OpeningTime>2025-07-03T02:16:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-03T05:16:44</CallFinishMaximumTime>
+    <VerbalDescription>MEDICAL EMERGENCY</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1009</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>13 SDEROT BEN GURION, TEL AVIV-YAFO, ISRAEL</CallFullAddress>
+    <Latitude>32.0809022</Latitude>
+    <Longitude>34.7742549</Longitude>
+    <OpeningTime>2025-07-01T02:57:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-01T06:26:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1010</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>30 JABOTINSKY ST, PETAH TIKVA, ISRAEL</CallFullAddress>
+    <Latitude>32.0907291</Latitude>
+    <Longitude>34.8782047</Longitude>
+    <OpeningTime>2025-06-17T10:55:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-17T17:34:44</CallFinishMaximumTime>
+    <VerbalDescription>MEDICAL EMERGENCY</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1011</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>17 ROTHSCHILD BLVD, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0659196</Latitude>
+    <Longitude>34.7751233</Longitude>
+    <OpeningTime>2025-06-21T14:36:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-21T16:26:44</CallFinishMaximumTime>
+    <VerbalDescription>FIRE IN RESIDENTIAL BUILDING</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1012</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>21 HERZL ST, HAIFA, ISRAEL</CallFullAddress>
+    <Latitude>32.8166653</Latitude>
+    <Longitude>34.9969731</Longitude>
+    <OpeningTime>2025-06-12T15:31:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-12T17:08:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1013</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>5 HANEVIIM ST, BEERSHEBA, ISRAEL</CallFullAddress>
+    <Latitude>31.2502</Latitude>
+    <Longitude>34.79261</Longitude>
+    <OpeningTime>2025-06-29T11:45:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-29T13:28:44</CallFinishMaximumTime>
+    <VerbalDescription>FIRE IN RESIDENTIAL BUILDING</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1014</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>25 YEHUDA HALEVI ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0638923</Latitude>
+    <Longitude>34.7723123</Longitude>
+    <OpeningTime>2025-06-08T10:06:44</OpeningTime>
+    <CallFinishMaximumTime />
+    <VerbalDescription>COLLAPSED WALL</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1015</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>50 ARLOZOROV ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0867933</Latitude>
+    <Longitude>34.7895122</Longitude>
+    <OpeningTime>2025-06-24T21:14:44</OpeningTime>
+    <CallFinishMaximumTime />
+    <VerbalDescription>FIRE IN RESIDENTIAL BUILDING</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1017</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>30 JABOTINSKY ST, PETAH TIKVA, ISRAEL</CallFullAddress>
+    <Latitude>32.0907291</Latitude>
+    <Longitude>34.8782047</Longitude>
+    <OpeningTime>2025-06-20T21:12:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-21T03:54:44</CallFinishMaximumTime>
+    <VerbalDescription>COLLAPSED WALL</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1018</Id>
+    <CallType>licentiousness</CallType>
+    <CallFullAddress>17 ROTHSCHILD BLVD, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0659196</Latitude>
+    <Longitude>34.7751233</Longitude>
+    <OpeningTime>2025-06-15T19:40:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-15T22:03:44</CallFinishMaximumTime>
+    <VerbalDescription>FIRE IN RESIDENTIAL BUILDING</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1019</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>21 HERZL ST, HAIFA, ISRAEL</CallFullAddress>
+    <Latitude>32.8166653</Latitude>
+    <Longitude>34.9969731</Longitude>
+    <OpeningTime>2025-07-01T22:51:44</OpeningTime>
+    <CallFinishMaximumTime />
+    <VerbalDescription>COLLAPSED WALL</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1020</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>5 HANEVIIM ST, BEERSHEBA, ISRAEL</CallFullAddress>
+    <Latitude>31.2502</Latitude>
+    <Longitude>34.79261</Longitude>
+    <OpeningTime>2025-07-07T04:58:44</OpeningTime>
+    <CallFinishMaximumTime>2025-07-07T14:34:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1021</Id>
+    <CallType>Thefts</CallType>
+    <CallFullAddress>25 YEHUDA HALEVI ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0638923</Latitude>
+    <Longitude>34.7723123</Longitude>
+    <OpeningTime>2025-06-24T05:22:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-24T09:52:44</CallFinishMaximumTime>
+    <VerbalDescription>MEDICAL EMERGENCY</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1022</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>50 ARLOZOROV ST, TEL AVIV, ISRAEL</CallFullAddress>
+    <Latitude>32.0867933</Latitude>
+    <Longitude>34.7895122</Longitude>
+    <OpeningTime>2025-06-30T13:57:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-30T21:53:44</CallFinishMaximumTime>
+    <VerbalDescription>COLLAPSED WALL</VerbalDescription>
+  </Call>
+  <Call>
+    <Id>1023</Id>
+    <CallType>2</CallType>
+    <CallFullAddress>13 SDEROT BEN GURION, TEL AVIV-YAFO, ISRAEL</CallFullAddress>
+    <Latitude>32.0809022</Latitude>
+    <Longitude>34.7742549</Longitude>
+    <OpeningTime>2025-06-17T01:27:44</OpeningTime>
+    <CallFinishMaximumTime>2025-06-17T08:03:44</CallFinishMaximumTime>
+    <VerbalDescription>ROAD TRAFFIC ACCIDENT</VerbalDescription>
+  </Call>
+</ArrayOfCall>

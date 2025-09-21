@@ -1,0 +1,167 @@
+[33ma9fcbbe[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Part of stage 7 working.
+[33m2a67a35[m Part of stage 7.
+[33m37a69a6[m Part of stage 7.
+[33mbf0b7a1[m stage 6 continue VolunteerMainWindow
+[33md1d2ee0[m stage 6 continue VolunteerMainWindow
+[33m5832312[m ___
+[33m5a55acc[m stage 6 continue VolunteerMainWindow
+[33mfd0a896[m ___
+[33m62b02e1[m stage 6 start VolunteerMainWindow
+[33ma672984[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33m7cfa047[m stage 6 continue volunteerOpenCalls
+[33m7474f4b[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33m486b005[m I made small corrections.
+[33mc74b7dc[m stage 6 fixed volunteerCloseCalls
+[33m1f23df6[m ____
+[33mf3b73b6[m stage 6 start  working on volunteerOpenCalls map
+[33m6680c47[m ___
+[33m62983a8[m I corrected the volunteer selection.
+[33m10fe382[m stage 6 continue  working on volunteerOpenCalls
+[33m26896f7[m I corrected the volunteer selection.
+[33m4253b86[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33mf282185[m ___
+[33med9327b[m stage 6 continue  working on VolunterrList
+[33mc79722e[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33m1f47338[m ___
+[33mcf00c53[m stage 6 continue  working on VolunterrOpenCalls
+[33m8b9afed[m I did a version merge.
+[33m1ba6b2c[m I did a version merge.
+[33mf568dad[m I was sorted into CALLS.
+[33mc32bdee[m stage 6 working on VolunterrOpenCalls
+[33m6eb4bb7[m stage 6 working on VolunterrOpenCalls
+[33m9711497[m stage 6 working on VolunterrOpenCalls
+[33m9fb85ef[m I was sorted into CALLS.
+[33m6a24174[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33mcb120dc[m I changed the file extension.
+[33mc6c6852[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33m53a843c[m stage 6 working on MainWindow
+[33m292cd8e[m I added filtering to CALL.
+[33m6281d77[m I added filtering to CALL.
+[33mc45c5ac[m stage 6 working on volunteerWindow
+[33m732cb87[m[33m ([m[1;33mtag: [m[1;33mStage6-Final-commit[m[33m)[m I fixed the problem.
+[33mec767ab[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33ma9c027a[m stage 6 working on volunteer
+[33m43c0aa7[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33m87ef709[m I fixed the problem.
+[33m2bcd4c1[m I fixed the problem.
+[33mbe85be3[m  stage 6  fix volunteerListWindow
+[33m3fb1814[m  stage 6  fix volunteerListWindow
+[33ma57b2d0[m I actually changed the login.
+[33m0e638fc[m I actually changed the login.
+[33m47a1c2b[m  stage 6  fix VolunteerWindow in pl
+[33mfab9a68[m I think I fixed the problem.
+[33mdc47601[m I strart change the login
+[33m609510c[m  stage 6  fixed VolunteerWindow
+[33m540caa8[m Login with password
+[33m05e79c5[m I managed to fix it.
+[33m4ea986e[m I started the login screen.
+[33mebf23d3[m Single reading view needs to be fixed.
+[33ma83751e[m I changed the call list a bit.
+[33m6efb394[m I made part of CallInList
+[33m906aedd[m[33m ([m[1;33mtag: [m[1;33mStage5-Final-commit[m[33m)[m I made small corrections.
+[33m6eea41e[m at 12 stage 5
+[33m9faaff4[m There are a few things left to fix.
+[33m81f94ad[m  9 b stage 5
+[33m2b103c6[m We have reached Chapter 8, Section D.
+[33m3d98cce[m   8b in stage 5
+[33m54267e2[m We have reached Chapter 8, Section B.
+[33m8b5896d[m We have reached Chapter 8, Section B.
+[33m300b3d0[m End of Chapter 8A, Stage 5
+[33m061ed75[m דmall change
+[33mb502cbc[m A tiny change
+[33m8a6ae3e[m End of Chapter 8A, Stage 5
+[33m7aa9afe[m We have reached chapter 7, a small hole needs to be filled in chapter 6.
+[33ma3df81e[m Small repair
+[33mc979ecb[m Small repair
+[33mffc842a[m In the middle of Chapter 6, Stage 5
+[33mba0cfdf[m We have reached chapter 6.
+[33meaf1392[m We have reached chapter 5.
+[33m18e4a3e[m End of Chapter 2, Stage 5.
+[33ma68bafc[m Small change
+[33m2fa3989[m We have reached section 6-5.
+[33m96002a4[m nothing
+[33maa94747[m start stage 5
+[33m4f8dbe4[m  aa
+[33mc06ee36[m[33m ([m[1;33mtag: [m[1;33mStage4-Final-commit[m[33m)[m finish stage 4
+[33me80bff2[m Correcting mistakes
+[33m9127a7a[m Correcting mistakes
+[33m80f690d[m little changes
+[33m4773359[m Stage 4  middle step 12
+[33m3b2a200[m Stage 4  middle step 12
+[33m8dc819e[m We added the login function.
+[33ma9876a5[m Stage 4  middle step 12
+[33mf9d87c7[m little changes
+[33mbab9259[m we add displayAdminMenu function
+[33mac11cde[m Stage 4  finish step 10
+[33mac3a795[m Stage 4 middle of step 9 CallImplementation- finish ChoosingCallForTreatment
+[33m059e13a[m Stage 4 middle of step 9 CallImplementation- finish ChoosingCallForTreatment
+[33mef679bc[m Stage 4 middle of step 9 CallImplementation- finish ChoosingCallForTreatment
+[33m11521a4[m we add GetClosedCallList function
+[33m0877d40[m we add GetClosedCallList function
+[33m464f6d2[m we add GetClosedCallList function
+[33mcd84f03[m Stage 4 middle of step 9 CallImplementation-ChoosingCallForTreatment
+[33m565773f[m Stage 4 finished of step 9 CallImplementation-UndoOfTreatmentUpdate
+[33m608933f[m we add DeleteCall function
+[33mbe843bc[m we add DeleteCall function
+[33m001fefc[m little change
+[33m6f49021[m Stage 4 continue of step 9 CallImplementation-UndoOfTreatmentUpdate
+[33m5002720[m Stage 4 continue of step 9 CallImplementation-UndoOfTreatmentUpdate
+[33mb1aed74[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33med8f5d8[m Stage 4 continue of step 9 CallImplementation-UndoOfTreatmentUpdate
+[33m4db3250[m we add DetermineStatus
+[33me313f29[m we add DetermineStatus
+[33m596be35[m Stage 4 continue of step 9 CallImplementation
+[33m91d19be[m Stage 4 continue of step 9 CallImplementation
+[33mc5507fc[m we add GetCallDetails
+[33m8b133fa[m we add GetCallDetails
+[33m0734f77[m Stage 4 continue of step 9 CallImplementation
+[33m1e602e6[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33mf44e285[m little changes
+[33m9c56fbb[m Stage 4 continue of step 9 AdminImplementation
+[33me163b05[m Stage 4 continue of step 9 VolunteerImplementation
+[33m0fd9329[m little changes
+[33mb9c5c6a[m little changes
+[33mba112da[m nothing new
+[33m267efa2[m Stage 4 continue of step 9
+[33md893128[m Stage 4 continue of step 9
+[33m43eeb1d[m Stage 4 continue of step 9
+[33m6d50051[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33m72540be[m Some of the normality checks in step 9
+[33mcc8dcd8[m Stage 4 middle of step 9
+[33m6e238cc[m Stage 4 middle of step 9
+[33m79254ae[m Chapter 9 continues
+[33m9964683[m little change
+[33mcefba0a[m Stage 4 start step 9
+[33mfd1a4e9[m Starting step 8
+[33m0a3bf2f[m little changes
+[33mdb2a2d1[m Stage 4 finished part 7
+[33m6e34086[m continue part 6
+[33mdad0b81[m Continue part 6
+[33mdae9e8c[m Continue part 6
+[33m912376f[m did CallInList Class
+[33m78dc813[m Continue stage4 After Merge
+[33ma9265e7[m Continue stage4
+[33m355d426[m in continue stage 4
+[33m319b739[m in middle stage 4
+[33ma20d992[m A small addition
+[33m56a74b5[m we started stage 4
+[33m261fc85[m we statrt stage 4
+[33mbc836ab[m Merge branch 'main' of https://github.com/smerzel/dotnet5785_6783_6916
+[33md7a24c8[m arrange the code.
+[33md32237e[m[33m ([m[1;33mtag: [m[1;33mStage3[m[33m)[m finish Stage3
+[33m1eada49[m few changes
+[33m0700dec[m finish Stage3
+[33m13b4892[m finish Stage3
+[33mcd1b9cc[m few changes
+[33m808cbea[m We made part of chapter 8
+[33mfc17465[m We made a space from chapter 6 and chapter 7 in step 3.
+[33ma45a856[m chapter6
+[33mf07a7ce[m Step 3  Chapter 6-3-end
+[33mc39c61e[m Step 3 End of Chapter 6-3
+[33m99d688f[m Step 3 End of Chapter 4
+[33m5e3c124[m[33m ([m[1;33mtag: [m[1;33mstage2[m[33m)[m stage 2
+[33mcd87e38[m fixed things in program+comments
+[33m4b7c4b5[m We made documentation for the code.
+[33m04ecf7f[m allmost finished
+[33m5f871da[m we finish stage 8
+[33ma328d84[m start

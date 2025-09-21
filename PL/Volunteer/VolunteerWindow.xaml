@@ -1,0 +1,96 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.Volunteer"
+        x:Class="PL.Volunteer.VolunteerWindow"
+        mc:Ignorable="d"
+        Title="VolunteerWindow" Height="450" Width="800"
+          DataContext="{Binding RelativeSource={RelativeSource Mode=Self}}"
+        >
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="160"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" Content="מספר זיהוי:"/>
+        <TextBox Grid.Row="0" Grid.Column="1" Text="{Binding CurrentVolunteer.Id, Mode=TwoWay}" 
+                 IsReadOnly="{Binding ButtonText, Converter={StaticResource ConvertUpdateToTrueKey}}"/>
+
+        <Label Grid.Row="1" Grid.Column="0" Content="שם מלא:"/>
+        <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding CurrentVolunteer.FullName, Mode=TwoWay}"/>
+
+        <Label Grid.Row="2" Grid.Column="0" Content="טלפון:"/>
+        <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding CurrentVolunteer.Phone, Mode=TwoWay}"/>
+
+        <Label Grid.Row="3" Grid.Column="0" Content="אימייל:"/>
+        <TextBox Grid.Row="3" Grid.Column="1" Text="{Binding CurrentVolunteer.Email, Mode=TwoWay}"/>
+
+        <Label Grid.Row="4" Grid.Column="0" Content="סיסמה:" 
+               Visibility="{Binding CurrentUserRole, Converter={StaticResource ConverterRoleToVisibility}}"/>
+        <PasswordBox Grid.Row="4" Grid.Column="1" 
+                     Visibility="{Binding CurrentUserRole, Converter={StaticResource ConverterRoleToVisibility}}"
+                     PasswordChanged="PasswordBox_PasswordChanged"/>
+
+        <Label Grid.Row="5" Grid.Column="0" Content="תפקיד:"/>
+        <ComboBox Grid.Row="5" Grid.Column="1"
+                  ItemsSource="{Binding Source={StaticResource RoleCollection}}"
+                  SelectedValue="{Binding CurrentVolunteer.Role, Mode=TwoWay}"
+                  IsEnabled="{Binding CurrentUserRole, Converter={StaticResource ConverterRoleToIsEnabled}}"/>
+
+        <Label Grid.Row="6" Grid.Column="0" Content="פעיל:"/>
+        <CheckBox Grid.Row="6" Grid.Column="1" IsChecked="{Binding CurrentVolunteer.Active, Mode=TwoWay}"/>
+
+        <Label Grid.Row="7" Grid.Column="0" Content="סך שיחות מטופלות:"/>
+        <TextBox Grid.Row="7" Grid.Column="1" Text="{Binding CurrentVolunteer.TotalCallsHandled}" IsReadOnly="True"/>
+
+        <Label Grid.Row="8" Grid.Column="0" Content="סך שיחות מבוטלות:"/>
+        <TextBox Grid.Row="8" Grid.Column="1" Text="{Binding CurrentVolunteer.TotalCallsCanceled}" IsReadOnly="True"/>
+
+        <Label Grid.Row="9" Grid.Column="0" Content="שיחות שפגו:"/>
+        <TextBox Grid.Row="9" Grid.Column="1" Text="{Binding CurrentVolunteer.TotalCallsChoseToHandleAndHaveExpired}" IsReadOnly="True"/>
+
+        <Label Grid.Row="10" Grid.Column="0" Content="כתובת:"/>
+        <TextBox Grid.Row="10" Grid.Column="1" Text="{Binding CurrentVolunteer.Address}"/>
+
+        <Label Grid.Row="11" Grid.Column="0" Content="מרחק מקסימלי:"/>
+        <TextBox Grid.Row="11" Grid.Column="1" Text="{Binding CurrentVolunteer.MaximumDistance}"/>
+
+        <Label Grid.Row="12" Grid.Column="0" Content="סוג מדידת מרחק:"/>
+        <ComboBox Grid.Row="12" Grid.Column="1" ItemsSource="{Binding Source={StaticResource DistanceTypeCollection}}"
+                  SelectedValue="{Binding CurrentVolunteer.DistanceType, Mode=TwoWay}"/>
+
+        <Label Grid.Row="13" Grid.Column="0" Content="סוג תחבורה:"/>
+        <ComboBox Grid.Row="13" Grid.Column="1" ItemsSource="{Binding Source={StaticResource TypeOfTransportationCollection}}"
+                  SelectedValue="{Binding CurrentVolunteer.TypeOfTransportation, Mode=TwoWay}"/>
+
+
+        <Button Grid.Row="15" Grid.ColumnSpan="2"
+                Content="{Binding ButtonText}"
+                HorizontalAlignment="Center" Width="120" Margin="10"
+                Visibility="{Binding CurrentUserRole, Converter={StaticResource ConverterRoleToVisibility}}"
+                Click="btnAddUpdate_Click"/>
+    </Grid>
+</Window>

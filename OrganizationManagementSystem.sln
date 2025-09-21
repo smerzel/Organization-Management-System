@@ -1,0 +1,70 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DalFacade", "DalFacade\DalFacade.csproj", "{F240B2E7-0EF3-48D4-B65D-135725AE7F88}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DalList", "DalList\DalList.csproj", "{B401D218-B545-4D55-8748-35844F6A598C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DalTest", "DalTest\DalTest.csproj", "{25143677-9447-42DC-87C7-4CB1644B4083}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DalXml", "DalXml\DalXml.csproj", "{0D1BEDD1-BFB7-4CCF-9213-B6C9B9966F0F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "xml", "xml", "{34FDE633-072F-41B6-9902-41D8F208381A}"
+	ProjectSection(SolutionItems) = preProject
+		xml\assignments.xml = xml\assignments.xml
+		xml\calls.xml = xml\calls.xml
+		xml\dal-config.xml = xml\dal-config.xml
+		xml\data-config.xml = xml\data-config.xml
+		xml\volunteers.xml = xml\volunteers.xml
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BL", "BL\BL.csproj", "{BF97FD64-D1BE-42F5-B007-73400D20C563}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlTest", "BlTest\BlTest.csproj", "{03EAD16E-CA62-48D6-87C7-17F181D6E523}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PL", "PL\PL.csproj", "{B4FAB856-9FA7-4A4D-80F6-0151AFC16144}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F240B2E7-0EF3-48D4-B65D-135725AE7F88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F240B2E7-0EF3-48D4-B65D-135725AE7F88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F240B2E7-0EF3-48D4-B65D-135725AE7F88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F240B2E7-0EF3-48D4-B65D-135725AE7F88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B401D218-B545-4D55-8748-35844F6A598C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B401D218-B545-4D55-8748-35844F6A598C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B401D218-B545-4D55-8748-35844F6A598C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B401D218-B545-4D55-8748-35844F6A598C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{25143677-9447-42DC-87C7-4CB1644B4083}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25143677-9447-42DC-87C7-4CB1644B4083}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25143677-9447-42DC-87C7-4CB1644B4083}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25143677-9447-42DC-87C7-4CB1644B4083}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D1BEDD1-BFB7-4CCF-9213-B6C9B9966F0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D1BEDD1-BFB7-4CCF-9213-B6C9B9966F0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D1BEDD1-BFB7-4CCF-9213-B6C9B9966F0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D1BEDD1-BFB7-4CCF-9213-B6C9B9966F0F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF97FD64-D1BE-42F5-B007-73400D20C563}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF97FD64-D1BE-42F5-B007-73400D20C563}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF97FD64-D1BE-42F5-B007-73400D20C563}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF97FD64-D1BE-42F5-B007-73400D20C563}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03EAD16E-CA62-48D6-87C7-17F181D6E523}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03EAD16E-CA62-48D6-87C7-17F181D6E523}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03EAD16E-CA62-48D6-87C7-17F181D6E523}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03EAD16E-CA62-48D6-87C7-17F181D6E523}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4FAB856-9FA7-4A4D-80F6-0151AFC16144}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4FAB856-9FA7-4A4D-80F6-0151AFC16144}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4FAB856-9FA7-4A4D-80F6-0151AFC16144}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4FAB856-9FA7-4A4D-80F6-0151AFC16144}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1586231D-E950-4B54-9438-D58D79535F92}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,150 @@
+﻿
+<Window x:Class="PL.Call.CallListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.Call"
+        mc:Ignorable="d"
+        Title="CallListWindow" Height="450" Width="800"
+        DataContext="{Binding RelativeSource={RelativeSource Self}}"
+        Loaded="CallListWindow_Loaded"
+        Closed="CallListWindow_Closed"
+        Background="#012A4A">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Content="Select Category:" Margin="10"/>
+
+        <ComboBox Grid.Row="0" Grid.Column="1" Margin="10"
+                  SelectedValue="{Binding Path=selectedStatus, Mode=TwoWay}"
+                  ItemsSource="{Binding Source={StaticResource StatusCollection}}" 
+                  SelectionChanged="ComboBox_Sort_SelectionChanged" />
+
+        <ComboBox Grid.Row="0" Grid.Column="2" Margin="10"
+                  SelectedValue="{Binding Path=selectedSort, Mode=TwoWay}"
+                  ItemsSource="{Binding Source={StaticResource SortCallCollection}}" 
+                  SelectionChanged="ComboBox_Status_SelectionChanged"/>
+
+        <!-- לוגו + טבלה -->
+        <Grid Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="3">
+          
+            <Image Source="pack://application:,,,/PL;component/Resources/logo.png" 
+       Stretch="Uniform"
+       Opacity="0.08"
+       HorizontalAlignment="Center"
+       VerticalAlignment="Center"
+       IsHitTestVisible="False"
+       Grid.ZIndex="0"/>
+
+            <!-- DataGrid -->
+            <DataGrid AutoGenerateColumns="False"
+                      Background="Transparent"
+                      ItemsSource="{Binding Path=CallList}"
+                      SelectedItem="{Binding SelectedCall, Mode=TwoWay}"
+                      MouseDoubleClick="updateCall_MouseDoubleClick"
+                      IsReadOnly="True"
+                      CanUserAddRows="False"
+                      Margin="0,0,0,10"
+                      Grid.ZIndex="1" >
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Call ID" Binding="{Binding CallId}" />
+                    <DataGridTextColumn Header="Call Type" Binding="{Binding CallType}" />
+                    <DataGridTextColumn Header="Opening Time" Binding="{Binding OpeningTime}" />
+
+                    <!-- עמודת סטטוס בצבע -->
+                    <DataGridTemplateColumn Header="Status">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Status}" Padding="4" HorizontalAlignment="Center">
+                                    <TextBlock.Style>
+                                        <Style TargetType="TextBlock">
+                                            <Setter Property="Background" Value="Transparent"/>
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding Status}" Value="Open">
+                                                    <Setter Property="Background" Value="LightBlue"/>
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding Status}" Value="IsBeingTreated">
+                                                    <Setter Property="Background" Value="LightGoldenrodYellow"/>
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding Status}" Value="Expired">
+                                                    <Setter Property="Background" Value="LightGreen"/>
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding Status}" Value="OpenAtRisk">
+                                                    <Setter Property="Background" Value="LightCoral"/>
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding Status}" Value="IsBeingTreatedAtRisk">
+                                                    <Setter Property="Background" Value="OrangeRed"/>
+                                                    <Setter Property="Foreground" Value="White"/>
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </TextBlock.Style>
+                                </TextBlock>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <DataGridTextColumn Header="Total Allocations" Binding="{Binding TotalAllocations}" />
+                    <DataGridTextColumn Header="Treatment Time" Binding="{Binding TreatmentCompletionTime}" />
+                    <DataGridTextColumn Header="Last Volunteer" Binding="{Binding LastVolunteerName}" />
+                    <DataGridTextColumn Header="RemainingTimeToDeadline Time" Binding="{Binding RemainingTimeToDeadline}" />
+                    <DataGridTextColumn Header="עדכון קריאה" />
+
+                    <!-- מחיקת קריאה -->
+                    <DataGridTemplateColumn Header="מחיקת קריאה" Width="Auto">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Button Content="מחק" Click="btnDeleteCall_Click">
+                                    <Button.Visibility>
+                                        <MultiBinding Converter="{StaticResource CanDeleteCallMultiConverter}">
+                                            <Binding Path="Status"/>
+                                            <Binding Path="TotalAllocations"/>
+                                        </MultiBinding>
+                                    </Button.Visibility>
+                                    <Button.IsEnabled>
+                                        <MultiBinding Converter="{StaticResource CanDeleteCallMultiConverter}">
+                                            <Binding Path="Status"/>
+                                            <Binding Path="TotalAllocations"/>
+                                        </MultiBinding>
+                                    </Button.IsEnabled>
+                                </Button>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <!-- ביטול הקצאה -->
+                    <DataGridTemplateColumn Header="מחיקת הקצאה" Width="Auto">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Button Content="מחק הקצאה" Click="btnDelete_Assigment"
+                                        Visibility="{Binding Status, Converter={StaticResource CanCancelAssignmentConverter}}"
+                                        IsEnabled="{Binding Status, Converter={StaticResource CanCancelAssignmentConverter}}" />
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+
+        <Button Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
+                Content="הוסף קריאה"
+                HorizontalAlignment="Center"
+                Height="40"
+                Width="150"
+                Click="btnAdd_Click" />
+    </Grid>
+</Window>
+

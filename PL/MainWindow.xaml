@@ -1,0 +1,156 @@
+﻿
+<Window x:Class="PL.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:PL"
+        Title="MainWindow" Height="600" Width="900"
+        Loaded="mainWindow_Loaded"
+        Closed="mainWindow_Closed"
+           Background="#012A4A"       
+    FontFamily="Segoe UI"
+        FontSize="14"
+        DataContext="{Binding RelativeSource={RelativeSource Self}}">
+
+    <Window.Resources>
+        <local:SimulatorButtonTextConverter x:Key="SimulatorButtonTextConverter"/>
+        <local:InverseBoolConverter x:Key="InverseBoolConverter"/>
+
+        <!-- סגנון כפתור אחיד -->
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#013A63"/>
+            <!-- כחול כהה אלגנטי -->
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="BorderBrush" Value="#014F86"/>
+            <!-- כחול מעט בהיר -->
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="6,3"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="6" >
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#01507A"/>
+                    <Setter Property="BorderBrush" Value="#0170A6"/>
+                </Trigger>
+                <Trigger Property="IsEnabled" Value="False">
+                    <Setter Property="Background" Value="#607D8B"/>
+                    <Setter Property="Foreground" Value="#CFD8DC"/>
+                    <Setter Property="Cursor" Value="Arrow"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="10" >
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- כותרת -->
+        <TextBlock Text="מסך ניהול מתנדב" 
+                   FontSize="26" FontWeight="Bold"
+                   Foreground="White"
+                   HorizontalAlignment="Center" Margin="0,10,0,20" Grid.Row="0"/>
+
+        <!-- שעון וטווח סיכון -->
+        <Border Grid.Row="1" BorderBrush="#014F86" BorderThickness="1" Padding="10" Margin="0,0,0,20" CornerRadius="8" Background="#013A63">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Row="0" Grid.Column="0" Text="שעון מערכת:" FontSize="16" VerticalAlignment="Center" Foreground="#B0C4DE" Margin="0,0,10,0"/>
+                <TextBlock Grid.Row="0" Grid.Column="1" FontSize="16"
+                           Text="{Binding CurrentTime}" VerticalAlignment="Center" Background="White" Padding="5" Foreground="Black"/>
+
+                <StackPanel Grid.Row="1" Grid.ColumnSpan="2" Orientation="Horizontal"
+                            HorizontalAlignment="Center" Margin="10">
+                    <Button Content="קדם דקה" Click="btnAddOneMinute_Click"
+                            IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBoolConverter}}"
+                            Width="90"/>
+                    <Button Content="קדם שעה" Click="btnAddOneHour_Click"
+                            IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBoolConverter}}"
+                            Width="90"/>
+                    <Button Content="קדם יום" Click="btnAddOneDay_Click"
+                            IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBoolConverter}}"
+                            Width="90"/>
+                   
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- תוכן מרכזי -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="3*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- אזור תצורה -->
+            <StackPanel Grid.Column="0" Margin="10" >
+                <TextBlock Text="טווח זמן סיכון:" FontWeight="Bold" Foreground="#B0C4DE"/>
+                <TextBox Text="{Binding RiskRange}" Margin="0,5,0,10"
+                         IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBoolConverter}}"
+                         BorderBrush="#014F86" BorderThickness="1" Padding="4" Foreground="White" Background="#013A63"/>
+                <Button Content="עדכן טווח סיכון" Height="30" Click="btnRiskRange"
+                        IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBoolConverter}}"/>
+
+                <TextBlock Text="מרווח סימולציה (ms):" FontWeight="Bold" Foreground="#B0C4DE"/>
+                <TextBox Width="60" Margin="5,5,0,20"
+                         Text="{Binding Interval, UpdateSourceTrigger=PropertyChanged}"
+                         IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBoolConverter}}"
+                         BorderBrush="#014F86" BorderThickness="1" Padding="4" Foreground="White" Background="#013A63"/>
+            </StackPanel>
+
+            <!-- אזור כפתורים -->
+            <StackPanel Grid.Column="1" Margin="10" HorizontalAlignment="Center" VerticalAlignment="Top" >
+                <Button Content="רשימת מתנדבים" Height="30" Width="200" Click="btnHandleVolunteers"/>
+                <Button Content="רשימת קריאות" Height="30" Width="200" Click="btnHandleCalls"/>
+                <Button Content="אתחול בסיס נתונים" Height="30" Width="200" Click="btnInitializeDB"
+                        IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBoolConverter}}"/>
+                <Button Content="איפוס בסיס נתונים" Height="30" Width="200" Click="btnResetDB"
+                        IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBoolConverter}}"/>
+                <Button Height="30" Width="200" Click="btn_StartStop_Simulator"
+                        Content="{Binding IsSimulatorRunning, Converter={StaticResource SimulatorButtonTextConverter}}"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- סטטיסטיקות סטטוסים -->
+        <ListBox ItemsSource="{Binding StatusCounts}" Grid.Row="3" Margin="0,20,0,0" 
+                 HorizontalContentAlignment="Stretch" MouseDoubleClick="StatusItem_DoubleClick">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Border Margin="5" Padding="5" BorderBrush="#0170A6" BorderThickness="1" CornerRadius="5" Background="#01507A">
+                        <TextBlock HorizontalAlignment="Center" Foreground="White" FontWeight="SemiBold">
+                            <Run Text="{Binding Key, Mode=OneWay}"/>
+                            <Run Text=" ("/>
+                            <Run Text="{Binding Value, Mode=OneWay}"/>
+                            <Run Text=")"/>
+                        </TextBlock>
+                    </Border>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </Grid>
+</Window>

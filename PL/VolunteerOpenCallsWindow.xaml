@@ -1,0 +1,77 @@
+﻿<Window  x:Class="PL.VolunteerOpenCallsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        xmlns:local="clr-namespace:PL"
+        mc:Ignorable="d"
+        
+        Title="VolunteerOpenCallsWindow" Height="450" Width="800"
+    DataContext="{Binding RelativeSource={RelativeSource Self}}" Background="#012A4A">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="2*"/>
+        </Grid.RowDefinitions>
+
+        <!-- סינון ומיון -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,0,0,10">
+            <Label Content="סנן לפי סוג:" VerticalAlignment="Center"/>
+            <ComboBox Width="150" Margin="5,0"
+                      ItemsSource="{Binding Source={StaticResource CallTypeCollection}}"
+                      SelectedValue="{Binding SelectedCallType, Mode=TwoWay}" />
+
+            <Label Content="מיין לפי:" VerticalAlignment="Center" Margin="20,0,0,0"/>
+            <ComboBox Width="150" Margin="5,0"
+                      ItemsSource="{Binding Source={StaticResource SortCallCollection}}"
+                      SelectedValue="{Binding SelectedSortField, Mode=TwoWay}" />
+
+            <Button Content="עדכן כתובת" Margin="20,0,0,0"
+                    Click="AddressUpdateButton_Click"/>
+        </StackPanel>
+
+        <!-- טבלת קריאות -->
+        <DataGrid Grid.Row="1" ItemsSource="{Binding OpenCalls}"
+                  SelectedItem="{Binding SelectedOpenCall, Mode=TwoWay}"
+                  AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single"
+                  SelectionChanged="DataGrid_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="מזהה" Binding="{Binding Id}" Width="SizeToHeader"/>
+                <DataGridTextColumn Header="סוג" Binding="{Binding CallType}" Width="*"/>
+                <DataGridTextColumn Header="כתובת" Binding="{Binding CallFullAddress}" Width="2*"/>
+                <DataGridTextColumn Header="מרחק (ק״מ)" Binding="{Binding CallDistanceFromTheVolunteer}" Width="*"/>
+                <DataGridTextColumn Header="זמן פתיחה" Binding="{Binding OpeningTime}" Width="*"/>
+                <DataGridTextColumn Header="תיאור מילולי" Binding="{Binding VerbalDescription}" Width="2*"/>
+                <DataGridTextColumn Header="זמן סיום מקסימלי" Binding="{Binding CallFinishMaximumTime}" Width="*"/>
+                <DataGridTemplateColumn Header="בחר" Width="80">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="בחר" Click="SelectCallButton_Click"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- תיאור מילולי ומפה -->
+        <!-- בתגית Grid Row="2" -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="3*"/>
+            </Grid.ColumnDefinitions>
+
+            <ScrollViewer Grid.Column="0" Margin="10" VerticalScrollBarVisibility="Auto">
+                <TextBlock Text="{Binding SelectedOpenCall.VerbalDescription}" 
+                   TextWrapping="Wrap" FontSize="14"/>
+            </ScrollViewer>
+
+            <wv2:WebView2 Grid.Column="1" Margin="10"
+                  Source="{Binding MapView}" />
+        </Grid>
+
+    </Grid>
+</Window>
